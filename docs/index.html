@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SchoolPorchOS | School management system for K to 12 schools</title>
+<meta name="description" content="Enrollment, grades, attendance and fees in one system for elementary, junior high and senior high schools in the Philippines.">
+<meta name="theme-color" content="#fbeef4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SchoolPorchOS">
+<meta property="og:description" content="Enrollment, grades, attendance and fees in one system for schools in the Philippines.">
+<meta property="og:url" content="https://jijialbor.github.io/SchoolPorchOS/">
+<meta property="og:image" content="https://jijialbor.github.io/SchoolPorchOS/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/symbol.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="#main"><img src="img/logo.svg" alt="SchoolPorchOS" width="210" height="33"></a>
+  <nav aria-label="Page sections">
+    <a href="#grades">Grades</a>
+    <a href="#plans">Plans</a>
+    <a href="#questions">Questions</a>
+    <a class="cta" href="#demo">Ask for a demo</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="porch">
+    <div class="sun" aria-hidden="true"></div>
+    <svg class="roof" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
+      <path class="inside" d="M0 330 720 24 1440 330V361H0Z"/>
+      <path class="beam" d="M-20 338.5 720 24 1460 338.5"/>
+    </svg>
+    <div class="welcome">
+      <h1>Where every school community connects</h1>
+      <p>Enrollment, grades, attendance and fees in one system, for elementary, junior high and senior high schools in the Philippines.</p>
+      <a class="button" href="#demo">Ask for a demo</a>
+    </div>
+  </section>
+
+  <section class="people wrap" aria-labelledby="people-title">
+    <h2 id="people-title">Who are you at school?</h2>
+    <div class="picker">
+      <div class="names" role="tablist" aria-labelledby="people-title">
+        <button role="tab" id="t-principal" aria-controls="p-principal" aria-selected="true">Principal</button>
+        <button role="tab" id="t-registrar" aria-controls="p-registrar" aria-selected="false" tabindex="-1">Registrar</button>
+        <button role="tab" id="t-teacher" aria-controls="p-teacher" aria-selected="false" tabindex="-1">Teacher</button>
+        <button role="tab" id="t-accounting" aria-controls="p-accounting" aria-selected="false" tabindex="-1">Accounting</button>
+        <button role="tab" id="t-parent" aria-controls="p-parent" aria-selected="false" tabindex="-1">Parent</button>
+        <button role="tab" id="t-student" aria-controls="p-student" aria-selected="false" tabindex="-1">Student</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-principal" aria-labelledby="t-principal" tabindex="0">
+        <p>Open a submitted grade sheet, then approve it or return it with a note. Only approved grades reach the report card.</p>
+        <div class="stage"><img class="screen" src="img/p-approve.webp" width="1720" height="1075" alt="List of grade sheets with their class, term, teacher and status"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-registrar" aria-labelledby="t-registrar" tabindex="0">
+        <p>Keep every learner in one list, from enrollment to promotion. Bring in the list you already have from Excel.</p>
+        <div class="stage"><img class="screen" src="img/r-students.webp" width="1720" height="1075" loading="lazy" alt="List of students with LRN, grade, section and enrollment status"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-teacher" aria-labelledby="t-teacher" tabindex="0">
+        <p>Type the scores and check attendance. The percentages, term grades and report cards are worked out for you.</p>
+        <div class="stage"><img class="screen" src="img/t-grade.webp" width="1720" height="1075" loading="lazy" alt="Gradebook of a Grade 7 Science class with scores and term grades"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-accounting" aria-labelledby="t-accounting" tabindex="0">
+        <p>See what each family has paid and what is still due. A wrong payment is reversed with a reason, never erased.</p>
+        <div class="stage"><img class="screen" src="img/a-bills.webp" width="1720" height="1075" loading="lazy" alt="Student bills with charges, discounts, payments and balances"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-parent" aria-labelledby="t-parent" tabindex="0">
+        <p>Look up grades, absences and the balance from a phone. One login shows all your children in the school.</p>
+        <div class="stage phones"><img src="img/m-grades.webp" width="640" height="1313" loading="lazy" alt="Grades of a Grade 7 learner on a phone"><img src="img/m-fees.webp" width="640" height="1313" loading="lazy" alt="Fees, payments and balance on a phone"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-student" aria-labelledby="t-student" tabindex="0">
+        <p>Check today’s classes and rooms, open files from your teachers, and see your approved grades.</p>
+        <div class="stage phones"><img src="img/m-sched.webp" width="640" height="1313" loading="lazy" alt="Class schedule with subjects, teachers and rooms on a phone"><img src="img/m-sgrades.webp" width="640" height="1313" loading="lazy" alt="A student’s grades on a phone"></div>
+      </div>
+    </div>
+    <p class="note">These are real screens of SchoolPorchOS. The people and numbers in them are made up.</p>
+  </section>
+
+  <section class="grades wrap" id="grades" aria-labelledby="grades-title">
+    <div>
+      <h2 id="grades-title">The teacher types scores. The grade works itself out.</h2>
+      <p>Weights and rounding follow DepEd Order 015, s. 2026, with the three-term school calendar. A private school with its own approved grading system can set that up instead.</p>
+    </div>
+    <table>
+      <caption>Grade 7 Science, Term 1, one sample learner</caption>
+      <thead><tr><th scope="col">Component</th><th scope="col">Score</th><th scope="col">Weight</th><th scope="col">Points</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Written works</th><td>77.50%</td><td>20%</td><td>15.50</td></tr>
+        <tr><th scope="row">Performance tasks</th><td>78.67%</td><td>50%</td><td>39.33</td></tr>
+        <tr><th scope="row">Examinations</th><td>80.30%</td><td>30%</td><td>24.09</td></tr>
+        <tr class="sum"><th scope="row" colspan="3">Initial grade</th><td>78.92</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row" colspan="3">Grade on the card<span>from the DepEd table for 2026-2027</span></th><td>82</td></tr></tfoot>
+    </table>
+  </section>
+
+  <section class="plans wrap" id="plans" aria-labelledby="plans-title">
+    <h2 id="plans-title">Start with what you need</h2>
+    <p class="intro">The monthly price depends on the plan and on how many students are enrolled. Accounts for parents and students are free.</p>
+    <dl>
+      <div><dt>Basic</dt><dd>Student records, enrollment, attendance, grades, report cards, announcements and reports.</dd></div>
+      <div><dt>Pro</dt><dd>Everything in Basic, with fees and payments, class schedules, messages, and the parent and student portal.</dd></div>
+      <div><dt>Pro +</dt><dd>Everything in Pro, with performance charts, your own staff roles, and email and text notifications. Notifications need an email service and a text provider.</dd></div>
+    </dl>
+  </section>
+
+  <section class="questions wrap" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Questions schools ask</h2>
+    <div>
+      <details><summary>Do we need internet?</summary><p>Not always. SchoolPorchOS can run on one Windows computer inside the school, and other computers and phones on the school network open it from there. Parents at home need an online setup, which we plan with you.</p></details>
+      <details><summary>Do we have to type all our students again?</summary><p>No. You can bring in a list from Excel or CSV, with one student in each row.</p></details>
+      <details><summary>Who can see our records?</summary><p>Each person has their own login and sees only what their role allows. Changes to grades and payments keep a history of who made them. Each school has its own database, and we agree in writing how your records are protected under the Data Privacy Act.</p></details>
+      <details><summary>Can parents pay online?</summary><p>Not yet. Families pay the school as they do now, and accounting records the payment. Parents with portal access can then see the new balance.</p></details>
+      <details><summary>Are the printed receipts official receipts?</summary><p>No. They are school acknowledgements, so keep issuing your BIR official receipts or invoices.</p></details>
+    </div>
+  </section>
+
+  <section class="demo" id="demo" aria-labelledby="demo-title">
+    <div class="wrap">
+      <div>
+        <h2 id="demo-title">Come and look around</h2>
+        <p>Ask for a free demo. We open a sample school with 455 made-up learners, and you try it as the principal, a teacher or a parent.</p>
+        <a class="button" href="mailto:jephonealbor19@gmail.com?subject=SchoolPorchOS%20demo&amp;body=School%20name%3A%0AAbout%20how%20many%20students%3A%0AGood%20day%20and%20time%20for%20a%20demo%3A%0A">Email us for a demo</a>
+      </div>
+      <address>
+        <b>Jephone Albor</b>
+        <a href="tel:+639329920041">0932 992 0041</a>
+        <a href="tel:+639946674407">0994 667 4407</a>
+        <a href="mailto:jephonealbor19@gmail.com">jephonealbor19@gmail.com</a>
+        <a href="https://www.facebook.com/JPHONVJVisuals/">Message us on Facebook</a>
+        <a href="SchoolPorchOS-for-schools.pdf">One-page summary (PDF)</a>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><span>© 2026 SchoolPorchOS by JPHON</span><a href="#main">Back to top</a></footer>
+<script src="site.js"></script>
+</body>
+</html>
